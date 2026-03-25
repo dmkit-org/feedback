@@ -1,6 +1,6 @@
 # DMKit Feedback
 
-This is the public issue tracker for [DMKit](https://dungeonmasterkit.com) — a campaign management tool for Dungeon Masters.
+This is the public issue tracker for DMKit — a campaign management tool for Dungeon Masters.
 
 Use this repo to report bugs or suggest new features. We read everything here.
 
@@ -35,7 +35,7 @@ Feel free to upvote (👍) existing requests you'd like to see prioritised.
 
 ## Asking a Question
 
-If you're not sure how something works, open an issue with the **question** label or check the [user guides](https://docs.dungeonmasterkit.com/docs/user-guides/getting-started).
+If you're not sure how something works, open an issue with the **question** label and we'll help you out.
 
 ---
 
